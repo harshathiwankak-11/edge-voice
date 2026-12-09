@@ -1,0 +1,6 @@
+server.log
+__pycache__/
+*.pyc
+.venv/
+*.mp3
+*.wav
